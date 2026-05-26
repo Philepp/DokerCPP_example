@@ -1,0 +1,8 @@
+version: '3.4'
+
+services:
+  dockercpp2:
+    image: dockercpp2
+    build:
+      context: .
+      dockerfile: ./Dockerfile
